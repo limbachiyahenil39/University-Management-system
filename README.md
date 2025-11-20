@@ -1,1 +1,1 @@
- university management system 
+ university management system :- Designed and implemented a robust University Management System using C programming. This application empowers university administrators to efficiently manage students, faculty, fees, and attendance. It features newly added modules for course management and marks/results processing, providing a complete solution for academic record keeping and operational oversight. The system is user-friendly, modular, and designed to streamline university workflows for both staff and students.
